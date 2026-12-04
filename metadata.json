@@ -1,0 +1,6 @@
+{
+  "name": "Bitácora de Auditoría Tiendas — Grupo dportenis",
+  "description": "Bitácora digital oficial de auditoría en sitio para tiendas de Comercial D'portenis, S.A. de C.V., con evaluación ponderada, ajustes, firmas digitales e impresión oficial en una hoja tamaño carta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
